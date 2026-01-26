@@ -8,7 +8,7 @@ azure-mgmt-resource>=1.0.0,<2.0.0
 azure-keyvault-secrets>=4.0.0
 azure-storage-blob>=1.0.0,<2.0.0
 azure-maps-search==2.0.0b1
-azure-core==1.31.0
+azure-core==1.38.0
 httpx
 groq
 pytest
