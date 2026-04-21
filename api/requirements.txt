@@ -1,7 +1,7 @@
 fastapi==0.95.2
 pydantic<2.0.0
 geocoder==1.38.1
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 azure-mgmt-compute>=1.0.0,<2.0.0
 azure-mgmt-storage>=1.0.0,<2.0.0
 azure-mgmt-resource>=1.0.0,<2.0.0
